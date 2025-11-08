@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Hello Compose</string>
+    <string name="toast">TOAST</string>
+    <string name="count">COUNT</string>
+    <string name="zero">0</string>
+</resources>
+
